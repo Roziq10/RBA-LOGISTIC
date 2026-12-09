@@ -1,3 +1,0 @@
-File di folder ini:
-index.html, manifest.json, sw.js, icon-192.png, icon-512.png
-Upload SEMUA file ini ke repository GitHub, lalu aktifkan GitHub Pages.
